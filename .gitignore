@@ -1,0 +1,26 @@
+# OMC state
+.omc/
+
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.iml
+.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Logs
+log/
+*.log
+
+# OS
+.DS_Store
+.vscode/

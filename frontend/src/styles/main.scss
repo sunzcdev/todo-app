@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+.v-application {
+  font-family: 'Roboto', sans-serif;
+}
+
+.list-enter-active,
+.list-leave-active {
+  transition: all 0.3s ease;
+}
+
+.list-enter-from,
+.list-leave-to {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.todo-completed .v-list-item-title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.overdue-text {
+  color: rgb(var(--v-theme-error)) !important;
+}
+
+.fab-btn {
+  position: fixed !important;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+}
+
+.color-swatch {
+  cursor: pointer;
+  border-radius: 50%;
+  transition: transform 0.15s ease;
+}
+
+.color-swatch:hover {
+  transform: scale(1.15);
+}
+
+.color-swatch.selected {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
